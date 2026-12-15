@@ -75,3 +75,4 @@ No. The 2026 installer keeps the previous major version side by side unless you 
 Maxon, Red Giant, Universe, Adobe Premiere Pro, After Effects, DaVinci Resolve, and Vegas Pro are trademarks of their respective owners. This page is an informational release summary and is not published by Maxon.
 
 <!-- m:9a2262fc56 -->
+
